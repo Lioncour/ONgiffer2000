@@ -27,9 +27,12 @@ const gifs = {
 
 app.use('/giffer', express.static(path.join(__dirname, 'giffer'), { maxAge: '7d' }));
 
-app.get('/', (req, res) => res.send('works'));
+// På Vercel kommer forespørslene inn som /api, lokalt som /
+const routes = ['/', '/api'];
 
-app.post('/', async (req, res) => {
+app.get(routes, (req, res) => res.send('works'));
+
+app.post(routes, async (req, res) => {
   const raw = await readRawBody(req);
 
   if (!verifySlack(req, raw)) {
