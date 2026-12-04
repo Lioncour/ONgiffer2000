@@ -1,6 +1,6 @@
 # ONgiffer2000
 
-Slack-slashkommando som poster Oslonøkkelen-gifer i kanalen. `/giff sus` poster sus.gif; `/giff` uten treff viser lista (bare for deg).
+Slack-slashkommando som poster Oslonøkkelen-gifer i kanalen. `/ong sus` poster sus.gif; `/ong` uten treff viser lista (bare for deg).
 
 ## Kjøre lokalt
 
@@ -19,8 +19,8 @@ Gifene serveres som statiske filer fra `/giffer/`, og Express-appen kjører som 
 
 1. api.slack.com/apps → Create New App → From scratch → velg workspacet.
 2. Slash Commands → Create New Command:
-   - Command: `/giff`
-   - Request URL: `https://<prosjekt>.vercel.app/`
+   - Command: `/ong`
+   - Request URL: `https://<prosjekt>.vercel.app/api`
 3. Basic Information → App Credentials → kopier **Signing Secret** til `SLACK_SIGNING_SECRET`.
 4. Install App → Install to Workspace (kan kreve godkjenning fra admin).
 
